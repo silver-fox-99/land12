@@ -1,0 +1,175 @@
+.pricing {
+  padding: 72px 0;
+  background: var(--color-surface);
+}
+
+.pricing__tag {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: #eef2f6;
+  color: var(--color-muted);
+  font-weight: 600;
+  font-size: 14px;
+  margin: 0 auto 24px;
+  width: fit-content;
+}
+
+.pricing__cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.pricing__card {
+  position: relative;
+  background: #ffffff;
+  border-radius: 28px;
+  padding: 28px 28px 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  color: var(--color-text);
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.12);
+  gap: 12px;
+}
+
+.pricing__card--featured {
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.16);
+}
+
+.pricing__badge {
+  position: absolute;
+  top: -16px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #ffd9c9;
+  color: #f96332;
+  font-weight: 700;
+  font-size: 13px;
+  padding: 8px 14px;
+  border-radius: 12px;
+}
+
+.pricing__name {
+  margin: 12px 0 10px;
+  font-family: var(--font-secondary);
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.pricing__description {
+  margin: 0 0 22px;
+  color: #646464;
+  line-height: 1.5;
+}
+
+.pricing__pricebox {
+  width: 100%;
+  background: #f1f1f1;
+  border-radius: 18px;
+  padding: 18px 18px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  flex: 1;
+  text-align: left;
+}
+
+.pricing__price-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: center;
+}
+
+.pricing__price {
+  font-family: var(--font-secondary);
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.pricing__old-price {
+  font-size: 28px;
+  color: #a0a0a0;
+  text-decoration: line-through;
+}
+
+.pricing__discount {
+  margin-left: auto;
+  background: #ffd9c9;
+  color: #f96332;
+  font-weight: 700;
+  font-size: 14px;
+  padding: 6px 10px;
+  border-radius: 10px;
+}
+
+.pricing__features {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  color: #555;
+  font-size: 16px;
+  line-height: 1.5;
+  align-items: flex-start;
+}
+
+.pricing__features li {
+  padding-left: 22px;
+  background: url("data:image/svg+xml,%3Csvg width='14' height='11' viewBox='0 0 14 11' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M3.873 11 0 7.34l1.472-1.405L3.873 8.21 12.528 0 14 1.405z' fill='%23777'/%3E%3C/svg%3E")
+    no-repeat 0 4px;
+  background-size: 14px 11px;
+}
+
+.pricing__cta {
+  margin-top: auto;
+  width: 100%;
+  border: none;
+  border-radius: 999px;
+  padding: 16px;
+  font-size: 17px;
+  font-weight: 700;
+  color: #ffffff;
+  background: #111111;
+  text-align: center;
+}
+
+@media (max-width: 1024px) {
+  .pricing {
+    padding: 60px 0;
+  }
+
+  .pricing__cards {
+    grid-template-columns: 1fr;
+  }
+
+  .pricing__card {
+    padding: 24px 24px 28px;
+  }
+}
+
+@media (max-width: 640px) {
+  .pricing {
+    padding: 48px 0;
+  }
+
+  .pricing__name {
+    font-size: 26px;
+  }
+
+  .pricing__price {
+    font-size: 32px;
+  }
+
+  .pricing__old-price {
+    font-size: 24px;
+  }
+}

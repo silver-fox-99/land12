@@ -1,0 +1,29 @@
+:root {
+  --font-primary: 'Geist', 'Inter', 'Helvetica Neue', Arial, sans-serif;
+  --font-secondary: 'Gilroy', 'Geologica', 'Inter', 'Helvetica Neue', Arial, sans-serif;
+  --font-size-base: 16px;
+  --line-height-base: 1.6;
+
+  --color-bg: #ffffff;
+  --color-surface: #ffffff;
+  --color-text: #1a1a1a;
+  --color-muted: #5d5d5d;
+  --color-accent: #f96332;
+  --color-border: #e4e4e4;
+
+  --page-max-width: 1200px;
+  --section-spacing: clamp(72px, 12vw, 128px);
+  --container-padding: 0;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+
+  --shadow-soft: 0 12px 40px rgba(0, 0, 0, 0.35);
+  --shadow-sharp: 0 10px 24px rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 1024px) {
+  :root {
+    --container-padding: 15px;
+  }
+}
