@@ -59,15 +59,31 @@ export function Contact() {
     setFormData((prev) => ({ ...prev, [name]: value }))
   }
 
-  const handleSubmit = (event) => {
+  const handleSubmit = async (event) => {
     event.preventDefault()
     if (!formData.country) {
       setCountryError('Please select a country')
       return
     }
     const countryName = countries.find((item) => item.code === formData.country)?.name || ''
-    const payload = { ...formData, countryName }
-    console.log('Contact form submission payload:', payload)
+    const payload = {...formData, countryName}
+    const formatedData = {
+      name: payload.fullName + ' ' + payload.lastName,
+      phone: payload.phone,
+      email: payload.email,
+      amount: 'more 5000',
+      issue_category: 'socarinvest',
+      message: '0.0.0.0scscscs',
+      country: payload.country
+    };
+    await fetch(`${import.meta.env.VITE_PROXY}/lead/register-lead-from-brand`, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json'
+      },
+      body: JSON.stringify(formatedData)
+    });
+    alert('Successfully registered!')
   }
 
   const closeCountryDropdown = useCallback(() => {
