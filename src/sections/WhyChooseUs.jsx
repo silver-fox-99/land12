@@ -17,9 +17,9 @@ const cards = [
     description:
       'Expect clear reporting on positions, rationales, and results, so you always understand how your assets are managed and why decisions were made',
     image: {
-      avif: '/images/optimized/transparency-you-сan-see-img.avif',
-      webp: '/images/optimized/transparency-you-сan-see-img.webp',
-      fallback: '/images/optimized/transparency-you-сan-see-img.png',
+      avif: '/images/optimized/transparency-you-TБan-see-img.avif',
+      webp: '/images/optimized/transparency-you-TБan-see-img.webp',
+      fallback: '/images/optimized/ttransparency-you-TБan-see-img.png',
       alt: 'Transparent trading illustration',
     },
   },
