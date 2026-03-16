@@ -20,34 +20,34 @@ export function Contact() {
   useEffect(() => {
     let canceled = false
     fetch(COUNTRIES_ENDPOINT)
-      .then((res) => res.json())
-      .then((data) => {
-        if (!Array.isArray(data)) {
-          throw new Error('Invalid countries payload')
-        }
-        const mapped = data
-          .map((item) => ({
-            code: item.cca2,
-            name: item?.name?.common || item.cca2,
-            flag: item?.flags?.svg || item?.flags?.png || '',
-          }))
-          .filter((item) => item.code && item.name)
-          .sort((a, b) => a.name.localeCompare(b.name))
+        .then((res) => res.json())
+        .then((data) => {
+          if (!Array.isArray(data)) {
+            throw new Error('Ungültige Länderdaten')
+          }
+          const mapped = data
+              .map((item) => ({
+                code: item.cca2,
+                name: item?.name?.common || item.cca2,
+                flag: item?.flags?.svg || item?.flags?.png || '',
+              }))
+              .filter((item) => item.code && item.name)
+              .sort((a, b) => a.name.localeCompare(b.name))
 
-        if (!canceled) {
-          setCountries(mapped)
-        }
-      })
-      .catch(() => {
-        if (!canceled) {
-          setCountryError('Unable to load countries right now.')
-        }
-      })
-      .finally(() => {
-        if (!canceled) {
-          setIsLoadingCountries(false)
-        }
-      })
+          if (!canceled) {
+            setCountries(mapped)
+          }
+        })
+        .catch(() => {
+          if (!canceled) {
+            setCountryError('Länder können derzeit nicht geladen werden.')
+          }
+        })
+        .finally(() => {
+          if (!canceled) {
+            setIsLoadingCountries(false)
+          }
+        })
 
     return () => {
       canceled = true
@@ -62,11 +62,11 @@ export function Contact() {
   const handleSubmit = async (event) => {
     event.preventDefault()
     if (!formData.country) {
-      setCountryError('Please select a country')
+      setCountryError('Bitte wählen Sie ein Land aus')
       return
     }
     const countryName = countries.find((item) => item.code === formData.country)?.name || ''
-    const payload = {...formData, countryName}
+    const payload = { ...formData, countryName }
     const formatedData = {
       name: payload.fullName + ' ' + payload.lastName,
       phone: payload.phone,
@@ -74,16 +74,16 @@ export function Contact() {
       amount: 'more 5000',
       issue_category: 'socarinvest',
       message: '0.0.0.0scscscs',
-      country: payload.country
-    };
+      country: payload.country,
+    }
     await fetch(`${import.meta.env.VITE_PROXY}/lead/register-lead-from-brand`, {
       method: 'POST',
       headers: {
-        'Content-Type': 'application/json'
+        'Content-Type': 'application/json',
       },
-      body: JSON.stringify(formatedData)
-    });
-    alert('Successfully registered!')
+      body: JSON.stringify(formatedData),
+    })
+    alert('Erfolgreich registriert!')
   }
 
   const closeCountryDropdown = useCallback(() => {
@@ -120,144 +120,144 @@ export function Contact() {
   }
 
   return (
-    <section className="contact" id="contact">
-      <div className="page__shell contact__shell">
-        <div className="contact__card">
-          <h2 className="contact__title">Contact Us</h2>
-          <p className="contact__subtitle">Leave your details and we will contact you</p>
+      <section className="contact" id="contact">
+        <div className="page__shell contact__shell">
+          <div className="contact__card">
+            <h2 className="contact__title">Kontaktieren Sie uns</h2>
+            <p className="contact__subtitle">Hinterlassen Sie Ihre Daten, und wir werden Sie kontaktieren</p>
 
-          <form className="contact__form" onSubmit={handleSubmit}>
-            <div className="contact__field">
-              <label htmlFor="fullName">Full name</label>
-              <input
-                id="fullName"
-                name="fullName"
-                type="text"
-                placeholder="Name"
-                value={formData.fullName}
-                onChange={handleChange}
-                required
-              />
-            </div>
-            <div className="contact__field">
-              <label htmlFor="lastName">Last name</label>
-              <input
-                id="lastName"
-                name="lastName"
-                type="text"
-                placeholder="Last name"
-                value={formData.lastName}
-                onChange={handleChange}
-                required
-              />
-            </div>
-            <div className="contact__field">
-              <label htmlFor="email">Email</label>
-              <input
-                id="email"
-                name="email"
-                type="email"
-                placeholder="Email"
-                value={formData.email}
-                onChange={handleChange}
-                required
-              />
-            </div>
-            <div className="contact__field">
-              <label htmlFor="country">Country</label>
-              <div
-                ref={dropdownRef}
-                className={`contact__select${countryOpen ? ' contact__select--open' : ''}`}
-                aria-expanded={countryOpen}
-              >
-                <button
-                  type="button"
-                  className="contact__select-trigger"
-                  onClick={toggleCountryDropdown}
-                  disabled={isLoadingCountries || !!countryError}
-                  aria-haspopup="listbox"
+            <form className="contact__form" onSubmit={handleSubmit}>
+              <div className="contact__field">
+                <label htmlFor="fullName">Vorname</label>
+                <input
+                    id="fullName"
+                    name="fullName"
+                    type="text"
+                    placeholder="Vorname"
+                    value={formData.fullName}
+                    onChange={handleChange}
+                    required
+                />
+              </div>
+              <div className="contact__field">
+                <label htmlFor="lastName">Nachname</label>
+                <input
+                    id="lastName"
+                    name="lastName"
+                    type="text"
+                    placeholder="Nachname"
+                    value={formData.lastName}
+                    onChange={handleChange}
+                    required
+                />
+              </div>
+              <div className="contact__field">
+                <label htmlFor="email">E-Mail</label>
+                <input
+                    id="email"
+                    name="email"
+                    type="email"
+                    placeholder="E-Mail"
+                    value={formData.email}
+                    onChange={handleChange}
+                    required
+                />
+              </div>
+              <div className="contact__field">
+                <label htmlFor="country">Land</label>
+                <div
+                    ref={dropdownRef}
+                    className={`contact__select${countryOpen ? ' contact__select--open' : ''}`}
+                    aria-expanded={countryOpen}
                 >
-                  {selectedCountry ? (
-                    <>
+                  <button
+                      type="button"
+                      className="contact__select-trigger"
+                      onClick={toggleCountryDropdown}
+                      disabled={isLoadingCountries || !!countryError}
+                      aria-haspopup="listbox"
+                  >
+                    {selectedCountry ? (
+                        <>
                       <span
-                        className="contact__flag"
-                        style={{ backgroundImage: `url(${selectedCountry.flag})` }}
-                        aria-hidden="true"
+                          className="contact__flag"
+                          style={{ backgroundImage: `url(${selectedCountry.flag})` }}
+                          aria-hidden="true"
                       />
-                      <span>{selectedCountry.name}</span>
-                    </>
-                  ) : (
-                    <span>{isLoadingCountries ? 'Loading countries…' : 'Select country'}</span>
-                  )}
-                  <span className="contact__select-arrow" aria-hidden="true">
+                          <span>{selectedCountry.name}</span>
+                        </>
+                    ) : (
+                        <span>{isLoadingCountries ? 'Länder werden geladen…' : 'Land auswählen'}</span>
+                    )}
+                    <span className="contact__select-arrow" aria-hidden="true">
                     <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <path
-                        d="M3 5.25L7 9.25L11 5.25"
-                        stroke="currentColor"
-                        strokeWidth="1.5"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
+                          d="M3 5.25L7 9.25L11 5.25"
+                          stroke="currentColor"
+                          strokeWidth="1.5"
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
                       />
                     </svg>
                   </span>
-                </button>
-                {countryOpen && !isLoadingCountries && (
-                  <div className="contact__options" role="listbox">
-                    <div className="contact__search">
-                      <input
-                        type="text"
-                        value={countrySearch}
-                        onChange={(event) => setCountrySearch(event.target.value)}
-                        placeholder="Search country"
-                        aria-label="Search country"
-                        autoFocus
-                      />
-                    </div>
-                    {filteredCountries.length > 0 ? (
-                      filteredCountries.map((country) => (
-                        <button
-                          key={country.code}
-                          type="button"
-                          className="contact__option"
-                          onClick={() => handleCountryPick(country.code)}
-                        >
-                          <span
-                            className="contact__flag"
-                            style={{ backgroundImage: `url(${country.flag})` }}
-                            aria-hidden="true"
+                  </button>
+                  {countryOpen && !isLoadingCountries && (
+                      <div className="contact__options" role="listbox">
+                        <div className="contact__search">
+                          <input
+                              type="text"
+                              value={countrySearch}
+                              onChange={(event) => setCountrySearch(event.target.value)}
+                              placeholder="Land suchen"
+                              aria-label="Land suchen"
+                              autoFocus
                           />
-                          <span>{country.name}</span>
-                        </button>
-                      ))
-                    ) : (
-                      <div className="contact__no-results" role="status">
-                        No countries found
+                        </div>
+                        {filteredCountries.length > 0 ? (
+                            filteredCountries.map((country) => (
+                                <button
+                                    key={country.code}
+                                    type="button"
+                                    className="contact__option"
+                                    onClick={() => handleCountryPick(country.code)}
+                                >
+                          <span
+                              className="contact__flag"
+                              style={{ backgroundImage: `url(${country.flag})` }}
+                              aria-hidden="true"
+                          />
+                                  <span>{country.name}</span>
+                                </button>
+                            ))
+                        ) : (
+                            <div className="contact__no-results" role="status">
+                              Keine Länder gefunden
+                            </div>
+                        )}
                       </div>
-                    )}
-                  </div>
-                )}
+                  )}
+                </div>
+                {countryError && <span className="contact__hint">{countryError}</span>}
               </div>
-              {countryError && <span className="contact__hint">{countryError}</span>}
-            </div>
-            <div className="contact__field contact__field--full">
-              <label htmlFor="phone">Phone number</label>
-              <input
-                id="phone"
-                name="phone"
-                type="tel"
-                placeholder="Phone number"
-                value={formData.phone}
-                onChange={handleChange}
-                required
-              />
-            </div>
+              <div className="contact__field contact__field--full">
+                <label htmlFor="phone">Telefonnummer</label>
+                <input
+                    id="phone"
+                    name="phone"
+                    type="tel"
+                    placeholder="Telefonnummer"
+                    value={formData.phone}
+                    onChange={handleChange}
+                    required
+                />
+              </div>
 
-            <button className="contact__submit" type="submit">
-              Send
-            </button>
-          </form>
+              <button className="contact__submit" type="submit">
+                Senden
+              </button>
+            </form>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
   )
 }

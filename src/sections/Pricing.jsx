@@ -1,33 +1,36 @@
 const plans = [
   {
     name: 'Silver',
-    description: 'Designed for first-time traders: tight spreads from 1.2 pips on MT4/MT5 plus micro-lot access',
+    description:
+        'Entwickelt für Trader mit ersten Erfahrungen: enge Spreads ab 1,2 Pips auf MT4/MT5 plus Zugang zu Micro-Lots',
     price: '$200',
     oldPrice: '$250',
     discount: '-20%',
-    features: ['Start with minimal risk', 'Ideal for building your first portfolio', 'Basic assets'],
+    features: ['Mit minimalem Risiko starten', 'Ideal für den Aufbau Ihres ersten Portfolios', 'Basiswerte'],
   },
   {
     name: 'Gold',
-    description: 'The next step: low spreads from 1.2 pips, added tooling, and flexible conditions for more active trading',
+    description:
+        'Der nächste Schritt: niedrige Spreads ab 1,2 Pips, zusätzliche Tools und flexible Bedingungen für aktiveres Trading',
     price: '$500',
     oldPrice: '$600',
     discount: '-20%',
-    features: ['Advanced tools', 'Low spreads', 'High-volume trading'],
+    features: ['Erweiterte Tools', 'Niedrige Spreads', 'Trading mit hohem Volumen'],
     featured: true,
   },
   {
     name: 'Platinum',
-    description: 'Minimal spreads, high-speed execution, and priority 24/7 support when stakes are higher',
+    description:
+        'Minimale Spreads, schnelle Ausführung und priorisierter 24/7-Support, wenn mehr auf dem Spiel steht',
     price: '$1500',
     oldPrice: '$1800',
     discount: '-20%',
     features: [
-      'Advanced tools',
-      'Low spreads',
-      'High-volume trading',
-      'Individual strategy',
-      'Access to “quiet” IPOs and private deals',
+      'Erweiterte Tools',
+      'Niedrige Spreads',
+      'Trading mit hohem Volumen',
+      'Individuelle Strategie',
+      'Zugang zu „stillen“ IPOs und privaten Deals',
     ],
   },
 ]
@@ -36,62 +39,62 @@ export function Pricing() {
   const { VITE_REGISTER = '#' } = import.meta.env
 
   return (
-    <section className="pricing" id="pricing">
-      <div className="page__shell">
-        <div className="pricing__tag">
+      <section className="pricing" id="pricing">
+        <div className="page__shell">
+          <div className="pricing__tag">
           <span aria-hidden="true" className="tag__icon">
             <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
               <path
-                d="M12.0832 10.0008C12.0832 11.1514 11.1504 12.0842 9.99982 12.0842C8.84924 12.0842 7.9165 11.1514 7.9165 10.0008C7.9165 8.85025 8.84924 7.91748 9.99982 7.91748C11.1504 7.91748 12.0832 8.85025 12.0832 10.0008Z"
-                stroke="#6B6B6B"
-                strokeWidth="1.5"
-                strokeLinecap="round"
-                strokeLinejoin="round"
+                  d="M12.0832 10.0008C12.0832 11.1514 11.1504 12.0842 9.99982 12.0842C8.84924 12.0842 7.9165 11.1514 7.9165 10.0008C7.9165 8.85025 8.84924 7.91748 9.99982 7.91748C11.1504 7.91748 12.0832 8.85025 12.0832 10.0008Z"
+                  stroke="#6B6B6B"
+                  strokeWidth="1.5"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
               />
               <path
-                d="M13.3334 4.16748C15.3995 4.16748 16.8253 4.48765 17.6108 4.73108C18.063 4.87124 18.3334 5.29989 18.3334 5.77336V13.9027C18.3334 14.832 17.3099 15.5312 16.3969 15.3587C15.6134 15.2108 14.5923 15.092 13.3334 15.092C9.37427 15.092 8.42469 16.5967 2.62069 15.3168C2.06056 15.1933 1.66669 14.6896 1.66669 14.116V5.76845C1.66669 4.95523 2.43401 4.3622 3.23167 4.52048C8.49727 5.56536 9.51744 4.16748 13.3334 4.16748Z"
-                stroke="#6B6B6B"
-                strokeWidth="1.5"
-                strokeLinecap="round"
-                strokeLinejoin="round"
+                  d="M13.3334 4.16748C15.3995 4.16748 16.8253 4.48765 17.6108 4.73108C18.063 4.87124 18.3334 5.29989 18.3334 5.77336V13.9027C18.3334 14.832 17.3099 15.5312 16.3969 15.3587C15.6134 15.2108 14.5923 15.092 13.3334 15.092C9.37427 15.092 8.42469 16.5967 2.62069 15.3168C2.06056 15.1933 1.66669 14.6896 1.66669 14.116V5.76845C1.66669 4.95523 2.43401 4.3622 3.23167 4.52048C8.49727 5.56536 9.51744 4.16748 13.3334 4.16748Z"
+                  stroke="#6B6B6B"
+                  strokeWidth="1.5"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
               />
               <path
-                d="M1.66669 7.5009C3.2928 7.5009 4.75405 6.17179 4.94086 4.79603M15.4171 4.58423C15.4171 6.28393 16.8879 7.89172 18.3334 7.89172M18.3334 12.5009C16.7508 12.5009 15.2168 13.5927 15.085 15.0828M5.00043 15.4143C5.00043 13.5733 3.50805 12.081 1.6671 12.081"
-                stroke="#6B6B6B"
-                strokeWidth="1.5"
-                strokeLinecap="round"
-                strokeLinejoin="round"
+                  d="M1.66669 7.5009C3.2928 7.5009 4.75405 6.17179 4.94086 4.79603M15.4171 4.58423C15.4171 6.28393 16.8879 7.89172 18.3334 7.89172M18.3334 12.5009C16.7508 12.5009 15.2168 13.5927 15.085 15.0828M5.00043 15.4143C5.00043 13.5733 3.50805 12.081 1.6671 12.081"
+                  stroke="#6B6B6B"
+                  strokeWidth="1.5"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
               />
             </svg>
           </span>
-          <span>Pricing</span>
-        </div>
-        <div className="pricing__cards">
-          {plans.map((plan) => (
-            <article key={plan.name} className={`pricing__card${plan.featured ? ' pricing__card--featured' : ''}`}>
-              {plan.featured && <div className="pricing__badge">Most popular</div>}
-              <h3 className="pricing__name">{plan.name}</h3>
-              <p className="pricing__description">{plan.description}</p>
+            <span>Preise</span>
+          </div>
+          <div className="pricing__cards">
+            {plans.map((plan) => (
+                <article key={plan.name} className={`pricing__card${plan.featured ? ' pricing__card--featured' : ''}`}>
+                  {plan.featured && <div className="pricing__badge">Am beliebtesten</div>}
+                  <h3 className="pricing__name">{plan.name}</h3>
+                  <p className="pricing__description">{plan.description}</p>
 
-              <div className="pricing__pricebox">
-                <div className="pricing__price-row">
-                  <span className="pricing__price">{plan.price}</span>
-                  <span className="pricing__old-price">{plan.oldPrice}</span>
-                  <span className="pricing__discount">{plan.discount}</span>
-                </div>
-                <ul className="pricing__features">
-                  {plan.features.map((item) => (
-                    <li key={item}>{item}</li>
-                  ))}
-                </ul>
-                <a className="pricing__cta" href={VITE_REGISTER}>
-                  Get an account
-                </a>
-              </div>
-            </article>
-          ))}
+                  <div className="pricing__pricebox">
+                    <div className="pricing__price-row">
+                      <span className="pricing__price">{plan.price}</span>
+                      <span className="pricing__old-price">{plan.oldPrice}</span>
+                      <span className="pricing__discount">{plan.discount}</span>
+                    </div>
+                    <ul className="pricing__features">
+                      {plan.features.map((item) => (
+                          <li key={item}>{item}</li>
+                      ))}
+                    </ul>
+                    <a className="pricing__cta" href={VITE_REGISTER}>
+                      Konto eröffnen
+                    </a>
+                  </div>
+                </article>
+            ))}
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
   )
 }
