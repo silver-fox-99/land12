@@ -1,0 +1,215 @@
+{
+  "header": {
+    "nav": {
+      "whyChooseUs": "Ventajas",
+      "howItWorks": "Proceso",
+      "tradeView": "Trading",
+      "faqs": "FAQ",
+      "contact": "Contacto"
+    },
+    "login": "Iniciar sesión",
+    "register": "Crear cuenta",
+    "languageSwitcher": "Selector de idioma",
+    "aria": {
+      "mainNavigation": "Navegación principal",
+      "openMenu": "Abrir menú",
+      "closeMenu": "Cerrar menú"
+    }
+  },
+  "hero": {
+    "headline": "Invierte a nivel global. Protege lo que has construido.",
+    "description": "Diseño de cartera a largo plazo que combina un crecimiento sostenible con una protección disciplinada del capital, creado para un mundo que nunca se detiene.",
+    "cta": "Empecemos a hacer trading",
+    "imageAlt": "Visual abstracto de un globo",
+    "stats": {
+      "spreads": {
+        "value": "0.0 pips",
+        "label": "Spreads desde"
+      },
+      "instruments": {
+        "label": "Instrumentos en los mercados"
+      },
+      "support": {
+        "value": "24/5",
+        "label": "Retiros rápidos y soporte"
+      }
+    }
+  },
+  "why": {
+    "tag": "Por qué nosotros",
+    "title": "Una visión integrada del mercado",
+    "subtitle": "Conectamos ciclos macroeconómicos, cambios regulatorios y control de riesgos en un solo plan, y adaptamos la exposición a tus objetivos para ofrecer un camino más estable en tiempos de incertidumbre.",
+    "cards": {
+      "whereWeInvest": {
+        "title": "Dónde invertimos",
+        "description": "Desde mercados desarrollados hasta regiones con alto potencial, supervisamos la regulación y el contexto político para reaccionar con anticipación a los cambios y abrir nuevas vías de crecimiento.",
+        "imageAlt": "Ilustración de cobertura global de inversión"
+      },
+      "transparency": {
+        "title": "Transparencia visible",
+        "description": "Recibirás informes claros sobre posiciones, fundamentos y resultados, para que siempre entiendas cómo se gestionan tus activos y por qué se toman las decisiones.",
+        "imageAlt": "Ilustración de trading transparente"
+      }
+    }
+  },
+  "automation": {
+    "title": "En mercados que se mueven rápido, la automatización y el análisis de datos no son ventajas extra, son la forma de ganar.",
+    "cards": {
+      "dataDriven": {
+        "title": "Decisiones basadas en datos",
+        "description": "Nos apoyamos en métricas precisas, análisis algorítmico y patrones reales del mercado. Sin emociones, solo señales validadas y cálculos limpios."
+      },
+      "marketAgility": {
+        "title": "Agilidad de mercado",
+        "description": "Respondemos directamente a la volatilidad adaptándonos en tiempo real para convertir el ruido del mercado en señales de crecimiento. En lugar de resistir las fluctuaciones, las aprovechamos ajustando la estrategia."
+      },
+      "diversification": {
+        "title": "Diversificación integral",
+        "description": "Operaciones equilibradas entre clases de activos y geografías ayudan a mantener resultados estables. Un modelo de riesgo e ingresos enfocado en el rendimiento a largo plazo."
+      }
+    }
+  },
+  "steps": {
+    "tag": "Cómo funciona",
+    "title": "Tres pasos para empezar",
+    "items": {
+      "profile": {
+        "title": "Perfil y objetivos",
+        "description": "Comparte tu horizonte y tu tolerancia al riesgo.",
+        "imageAlt": "Ilustración de perfil y objetivos"
+      },
+      "planPreview": {
+        "title": "Vista previa del plan",
+        "description": "Proponemos una cartera diversificada y explicamos los controles de riesgo.",
+        "imageAlt": "Ilustración de vista previa del plan"
+      },
+      "launchTrack": {
+        "title": "Lanzar y seguir",
+        "description": "Activa todo en nuestro portal de clientes y recibe actualizaciones periódicas.",
+        "imageAlt": "Ilustración de lanzamiento y seguimiento"
+      }
+    }
+  },
+  "pricing": {
+    "tag": "Precios",
+    "mostPopular": "Más popular",
+    "cta": "Crear cuenta",
+    "plans": {
+      "start": {
+        "name": "Start",
+        "description": "Inicio recomendado: $200",
+        "features": [
+          "Operaciones simples y claras",
+          "Acceso rápido al mercado",
+          "Control del riesgo desde el inicio"
+        ],
+        "note": "Empieza hoy y da tus primeros pasos con confianza"
+      },
+      "plus": {
+        "name": "Plus",
+        "description": "Balance óptimo: desde $500",
+        "price": "desde $500",
+        "features": [
+          "Más herramientas y oportunidades",
+          "Señales más precisas",
+          "Mejores condiciones"
+        ],
+        "note": "Más control, más oportunidades, mejores resultados"
+      },
+      "max": {
+        "name": "Max",
+        "description": "Para estrategias avanzadas: desde $1500",
+        "price": "desde $1500",
+        "features": [
+          "Acceso completo a todas las funciones",
+          "Atención prioritaria",
+          "Estrategias más avanzadas"
+        ],
+        "note": "Haz que tu capital trabaje de forma inteligente"
+      }
+    }
+  },
+  "faqs": {
+    "tag": "Preguntas frecuentes",
+    "items": {
+      "platform": {
+        "title": "¿Qué plataforma utilizan?",
+        "content": "Utilizamos una plataforma moderna y fácil de usar de Libertex, diseñada específicamente para operaciones rápidas y eficientes, ideal tanto para principiantes como para profesionales."
+      },
+      "withdrawals": {
+        "title": "¿Qué tan rápido se realizan los retiros?",
+        "content": "Los retiros generalmente se procesan dentro de 2 a 4 días hábiles. En muchos casos, los fondos se acreditan incluso el mismo día."
+      },
+      "ai": {
+        "title": "¿Cómo funciona la IA en su sistema?",
+        "content": "Nuestra IA analiza el mercado en tiempo real, detecta oportunidades de forma temprana y proporciona señales de trading basadas en datos, evitando errores emocionales."
+      },
+      "whyUs": {
+        "title": "¿Por qué debería elegirlos?",
+        "content": "Porque le ofrecemos una ventaja real: plataforma regulada, decisiones respaldadas por IA, retiros rápidos y atención personalizada. No opera solo, opera con un sistema."
+      },
+      "earnMore": {
+        "title": "¿Cómo puedo ganar más?",
+        "content": "Actuando de forma estratégica y no emocional: uso de nuestras señales de IA, correcta gestión del riesgo y aplicación disciplinada de estrategias probadas. Las ganancias no dependen de la suerte, sino de la estructura y el timing — eso es exactamente lo que ofrecemos."
+      }
+    }
+  },
+  "contact": {
+    "title": "Contáctanos",
+    "subtitle": "Deja tus datos y nos pondremos en contacto contigo",
+    "submit": "Enviar",
+    "success": "¡Registro completado con éxito!",
+    "errors": {
+      "loadCountries": "No es posible cargar los países en este momento.",
+      "selectCountry": "Por favor, selecciona un país"
+    },
+    "fields": {
+      "fullName": {
+        "label": "Nombre",
+        "placeholder": "Nombre"
+      },
+      "lastName": {
+        "label": "Apellido",
+        "placeholder": "Apellido"
+      },
+      "email": {
+        "label": "Correo electrónico",
+        "placeholder": "Correo electrónico"
+      },
+      "country": {
+        "label": "País",
+        "placeholder": "Seleccionar país",
+        "loading": "Cargando países…",
+        "searchPlaceholder": "Buscar país",
+        "searchLabel": "Buscar país",
+        "noResults": "No se encontraron países"
+      },
+      "phone": {
+        "label": "Número de teléfono",
+        "placeholder": "Número de teléfono"
+      }
+    }
+  },
+  "footer": {
+    "logoAlt": "Logo",
+    "logoText": "Logo",
+    "rightsReserved": "Todos los derechos reservados.",
+    "riskTitle": "Opera con responsabilidad:",
+    "riskText": "La negociación de instrumentos financieros conlleva un alto nivel de riesgo y puede no ser adecuada para todos los inversores. Asegúrate de comprender los riesgos implicados, ya que puedes perder todo tu capital invertido. El rendimiento pasado de los instrumentos de trading no es un indicador fiable de resultados futuros. Lee nuestro Aviso de Divulgación de Riesgos.",
+    "businessNameLabel": "Nombre de la empresa:",
+    "registrationNumberLabel": "Número de registro:",
+    "vatNumberLabel": "Número de IVA:",
+    "headquartersLabel": "Sede central:",
+    "representativeOfficeLabel": "Oficina de representación (Alemania):",
+    "bafinLabel": "Registrado en BaFin (ID de BaFin):",
+    "cysecLabel": "Número de licencia CySEC:",
+    "footerNavigationAria": "Navegación del pie de página",
+    "nav": {
+      "aboutUs": "SOBRE NOSOTROS",
+      "howItWorks": "CÓMO FUNCIONA",
+      "pricing": "PRECIOS",
+      "tradeView": "TRADE VIEW",
+      "faq": "FAQ"
+    }
+  }
+}

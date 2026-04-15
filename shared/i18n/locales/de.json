@@ -1,0 +1,216 @@
+{
+  "header": {
+    "nav": {
+      "whyChooseUs": "Warum wir",
+      "howItWorks": "Wie es funktioniert",
+      "pricing": "Preise",
+      "tradeView": "Trade View",
+      "faqs": "FAQ",
+      "contact": "Kontakt"
+    },
+    "login": "Anmelden",
+    "register": "Konto erstellen",
+    "languageSwitcher": "Sprachauswahl",
+    "aria": {
+      "mainNavigation": "Hauptnavigation",
+      "openMenu": "Menü öffnen",
+      "closeMenu": "Menü schließen"
+    }
+  },
+  "hero": {
+    "headline": "Global investieren. Schützen, was Sie aufgebaut haben.",
+    "description": "Langfristige Portfolioplanung, die nachhaltiges Wachstum mit diszipliniertem Kapitalschutz verbindet — entwickelt für eine Welt, die niemals stillsteht.",
+    "cta": "Jetzt mit dem Trading beginnen",
+    "imageAlt": "Abstrakte Darstellung eines Globus",
+    "stats": {
+      "spreads": {
+        "value": "0.0 pips",
+        "label": "Spreads ab"
+      },
+      "instruments": {
+        "label": "Instrumente in globalen Märkten"
+      },
+      "support": {
+        "value": "24/5",
+        "label": "Schnelle Auszahlungen und Support"
+      }
+    }
+  },
+  "why": {
+    "tag": "Warum wir",
+    "title": "Ein integrierter Blick auf den Markt",
+    "subtitle": "Wir verbinden Makrozyklen, politische Veränderungen und Risikokontrollen in einem klaren Plan und passen das Marktengagement an Ihre Ziele an, damit Sie stabiler durch unsichere Zeiten navigieren können.",
+    "cards": {
+      "whereWeInvest": {
+        "title": "Wo wir investieren",
+        "description": "Von entwickelten Märkten bis hin zu Regionen mit hohem Potenzial beobachten wir Regulierung und politisches Umfeld, damit wir früh auf veränderte Bedingungen reagieren und neue Wachstumskanäle eröffnen können.",
+        "imageAlt": "Illustration globaler Investmentabdeckung"
+      },
+      "transparency": {
+        "title": "Transparenz, die Sie sehen können",
+        "description": "Sie erhalten klare Berichte über Positionen, Entscheidungsgründe und Ergebnisse, damit Sie jederzeit verstehen, wie Ihre Vermögenswerte verwaltet werden und warum Entscheidungen getroffen wurden.",
+        "imageAlt": "Illustration transparenter Handelsprozesse"
+      }
+    }
+  },
+  "automation": {
+    "title": "In schnelllebigen Märkten sind Automatisierung und Datenanalyse keine Extras, sondern der Weg zum Erfolg.",
+    "cards": {
+      "dataDriven": {
+        "title": "Datenbasierte Entscheidungen",
+        "description": "Wir verlassen uns auf präzise Kennzahlen, algorithmische Analysen und reale Marktbewegungen. Keine Emotionen, nur validierte Signale und saubere Berechnungen."
+      },
+      "marketAgility": {
+        "title": "Marktagilität",
+        "description": "Wir reagieren direkt auf Volatilität und passen uns in Echtzeit an, um Marktrauschen in Wachstumssignale zu verwandeln. Statt Schwankungen zu widerstehen, nutzen wir sie durch flexible Strategieanpassung."
+      },
+      "diversification": {
+        "title": "Umfassende Diversifikation",
+        "description": "Ausgewogene Positionen über Anlageklassen und Regionen hinweg unterstützen stabile Erträge. Ein Risiko-Ertrags-Modell mit Fokus auf langfristige Performance."
+      }
+    }
+  },
+  "steps": {
+    "tag": "Wie es funktioniert",
+    "title": "Drei Schritte zum Start",
+    "items": {
+      "profile": {
+        "title": "Profil & Ziele",
+        "description": "Teilen Sie Ihren Anlagehorizont und Ihre Risikotoleranz mit.",
+        "imageAlt": "Illustration zu Profil und Zielen"
+      },
+      "planPreview": {
+        "title": "Vorschau des Plans",
+        "description": "Wir schlagen ein diversifiziertes Portfolio vor und erläutern die Risikokontrollen.",
+        "imageAlt": "Illustration der Planvorschau"
+      },
+      "launchTrack": {
+        "title": "Start & Monitoring",
+        "description": "Aktivieren Sie alles in unserem Kundenportal und erhalten Sie regelmäßige Updates.",
+        "imageAlt": "Illustration zu Start und Nachverfolgung"
+      }
+    }
+  },
+  "pricing": {
+    "tag": "Preise",
+    "mostPopular": "Am beliebtesten",
+    "cta": "Konto eröffnen",
+    "plans": {
+      "start": {
+        "name": "Start",
+        "description": "Empfohlener Start: $200",
+        "features": [
+          "Zugang zu Basisinstrumenten",
+          "Klare und einfache Umsetzung",
+          "Kontrolliertes Risikomanagement"
+        ],
+        "note": "Fang noch heute an und mach deine ersten Schritte mit Zuversicht"
+      },
+      "plus": {
+        "name": "Plus",
+        "description": "Empfohlener Betrag: ab $1000",
+        "price": "ab $1000",
+        "features": [
+          "Erweiterte Instrumente",
+          "Verbesserte Handelsbedingungen",
+          "Zusätzliche Marktanalysen"
+        ],
+        "note": "Mehr Kontrolle, mehr Chancen, bessere Ergebnisse"
+      },
+      "max": {
+        "name": "Max",
+        "description": "Empfohlen für aktive Strategien: ab $5000",
+        "price": "ab $5000",
+        "features": [
+          "Voller Funktionsumfang",
+          "Priorisierter Support",
+          "Erweiterte Strategieoptionen"
+        ],
+        "note": "Lass dein Kapital intelligent für dich arbeiten"
+      }
+    }
+  },
+  "faqs": {
+    "tag": "FAQ",
+    "items": {
+      "platform": {
+        "title": "Welche Plattform nutzen Sie?",
+        "content": "Wir nutzen eine moderne, benutzerfreundliche Plattform von Libertex, die speziell für schnelle und effiziente Trades entwickelt wurde – ideal für Einsteiger und Profis."
+      },
+      "withdrawals": {
+        "title": "Wie schnell erfolgt die Auszahlung?",
+        "content": "Auszahlungen werden in der Regel innerhalb von 2-4 Werktagen bearbeitet. In vielen Fällen erfolgt die Gutschrift sogar noch am selben Tag."
+      },
+      "ai": {
+        "title": "Wie funktioniert die KI in Ihrem System?",
+        "content": "Unsere KI analysiert den Markt in Echtzeit, erkennt Chancen frühzeitig und liefert datenbasierte Handelssignale, die emotionale Fehler vermeiden."
+      },
+      "whyUs": {
+        "title": "Wieso soll ich Sie wählen?",
+        "content": "Weil wir Ihnen einen echten Vorteil bieten: regulierte Plattform, KI-gestützte Entscheidungen, schnelle Auszahlungen und persönliche Betreuung. Sie handeln nicht allein – Sie handeln mit System."
+      },
+      "earnMore": {
+        "title": "Wie kann ich mehr verdienen?",
+        "content": "Indem Sie strategisch statt emotional handeln: Nutzung unserer KI-Signale, richtige Risikoverteilung und konsequente Umsetzung bewährter Strategien. Mehr Gewinn entsteht nicht durch Glück, sondern durch Struktur und Timing – genau das liefern wir."
+      }
+    }
+  },
+  "contact": {
+    "title": "Kontaktieren Sie uns",
+    "subtitle": "Hinterlassen Sie Ihre Daten und wir werden Sie kontaktieren",
+    "submit": "Senden",
+    "success": "Erfolgreich registriert!",
+    "errors": {
+      "loadCountries": "Die Länderliste kann derzeit nicht geladen werden.",
+      "selectCountry": "Bitte wählen Sie ein Land aus"
+    },
+    "fields": {
+      "fullName": {
+        "label": "Vorname",
+        "placeholder": "Vorname"
+      },
+      "lastName": {
+        "label": "Nachname",
+        "placeholder": "Nachname"
+      },
+      "email": {
+        "label": "E-Mail",
+        "placeholder": "E-Mail"
+      },
+      "country": {
+        "label": "Land",
+        "placeholder": "Land auswählen",
+        "loading": "Länder werden geladen…",
+        "searchPlaceholder": "Land suchen",
+        "searchLabel": "Land suchen",
+        "noResults": "Keine Länder gefunden"
+      },
+      "phone": {
+        "label": "Telefonnummer",
+        "placeholder": "Telefonnummer"
+      }
+    }
+  },
+  "footer": {
+    "logoAlt": "Logo",
+    "logoText": "Logo",
+    "rightsReserved": "Alle Rechte vorbehalten.",
+    "riskTitle": "Verantwortungsbewusst handeln:",
+    "riskText": "Der Handel mit Finanzinstrumenten ist mit einem hohen Risiko verbunden und eignet sich möglicherweise nicht für alle Anleger. Bitte stellen Sie sicher, dass Sie die damit verbundenen Risiken verstehen, da Sie Ihr gesamtes investiertes Kapital verlieren können. Die vergangene Wertentwicklung von Handelsinstrumenten ist kein verlässlicher Indikator für zukünftige Ergebnisse. Bitte lesen Sie unseren Hinweis zur Risikoaufklärung.",
+    "businessNameLabel": "Firmenname:",
+    "registrationNumberLabel": "Registrierungsnummer:",
+    "vatNumberLabel": "USt-IdNr.:",
+    "headquartersLabel": "Hauptsitz:",
+    "representativeOfficeLabel": "Vertretungsbüro (Deutschland):",
+    "bafinLabel": "Registriert bei der BaFin (BaFin ID):",
+    "cysecLabel": "CySEC-Lizenznummer:",
+    "footerNavigationAria": "Footer-Navigation",
+    "nav": {
+      "aboutUs": "ÜBER UNS",
+      "howItWorks": "WIE ES FUNKTIONIERT",
+      "pricing": "PREISE",
+      "tradeView": "TRADE VIEW",
+      "faq": "FAQ"
+    }
+  }
+}
