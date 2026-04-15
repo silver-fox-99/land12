@@ -192,8 +192,8 @@ export function Footer() {
                 </svg>
               </span>
                 <div className="footer__phone-list">
-                  <a href="tel:+34">ES: +34</a>
-                  <a href="tel:+49">DE: +49</a>
+                  <a href="tel:+34689147214">ES: +34689147214</a>
+                  <a href="tel:+4930544480825">DE: +4930544480825</a>
                 </div>
               </div>
             </div>
